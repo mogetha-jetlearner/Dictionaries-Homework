@@ -1,0 +1,27 @@
+student = {"name":"Mogetha", "age":12, "grade":"8"}
+print(student["name"])
+student["school"]="LilMinds"
+student["age"]=13
+del student["grade"]
+car = {"brand": "Honda", "model": "City", "year": 2023}
+print(car.keys())
+print(car.values())
+print(car.items())
+subjects = {
+    "Maths" : 82,
+    "English" : 73,
+    "Science" : 93,
+    "History" : 61,
+    "Geography" : 98
+}
+subjects = [
+    {
+    "Maths" : 82,
+    "English" : 73,
+    "Science" : 93,
+    "History" : 61,
+    "Geography" : 98
+}
+]
+
+
